@@ -1,0 +1,12 @@
+column,missing_count,missing_percentage,missing_positive,missing_zero,unique_non_missing
+magnitud2,24036,99.09,7428,16608,60
+otros,22657,93.4,6895,15762,1358
+descausa,9974,41.12,3730,6244,8021
+di_comments,9963,41.07,3469,6494,12889
+lugar,8507,35.07,3034,5473,7850
+name2,4804,19.8,1521,3283,3438
+level2,4115,16.96,1425,2690,3630
+causa,755,3.11,149,606,11
+fechapor,124,0.51,39,85,149
+fechafec,118,0.49,38,80,1166
+fuentes,16,0.07,2,14,13024

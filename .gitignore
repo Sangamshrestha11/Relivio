@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.env
+datasets/raw/
+src-backup*/
+frontend-src-backup/
+*.backup.js
+*.zip

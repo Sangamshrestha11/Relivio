@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+/* Design tokens: use these as Tailwind classes, e.g. bg-surface, text-muted */
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-action: var(--action);
+}
+
+@layer base {
+  :root {
+    --canvas: #f5f7fa;
+    --surface: #fff;
+    --ink: #263445;
+    --muted: #57677c;
+    --line: #dce4ee;
+    --soft: #eaf1fc;
+    --action: #2059b6;
+  }
+
+  [data-theme='dark'] {
+    color-scheme: dark;
+    --canvas: #101827;
+    --surface: #182338;
+    --ink: #edf3fd;
+    --muted: #b4c4da;
+    --line: #35455e;
+    --soft: #233651;
+    --action: #9bc3ff;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--canvas);
+    color: var(--ink);
+    font-size: 14px;
+  }
+
+  button:not(:disabled),
+  select,
+  summary {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  dialog::backdrop {
+    background: #0b1629a8;
+  }
+
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

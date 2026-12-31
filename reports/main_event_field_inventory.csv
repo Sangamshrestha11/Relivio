@@ -1,0 +1,66 @@
+field,data_type,missing_count,missing_percentage,unique_values,sample_values
+serial,str,0,0.0,24150,93141 | 97398 | 97399
+level0,int64,0,0.0,5,1 | 2 | 2
+level1,int64,0,0.0,75,1003016 | 2005028 | 2004029
+level2,float64,4115,16.96,3630,1003016104.0 | 2005024005.0 | 3008047031.0
+name0,str,0,0.0,5,Eastern Region | Central Region | Central Region
+name1,str,0,0.0,75,Siraha | Nuwakot | Rasuwa
+name2,str,4804,19.8,3438,Kalyanpur Jabdi | BANEPA MUNICIPALITY | JHADEWA
+evento,str,0,0.0,29,FIRE | FIRE | FIRE
+lugar,str,8507,35.07,7850,Ward no-3. | Bhalubazar 4 | Khopasi
+fechano,int64,0,0.0,43,1993 | 1997 | 1997
+fechames,int64,0,0.0,12,4 | 5 | 5
+fechadia,int64,0,0.0,32,10 | 0 | 0
+muertos,int64,0,0.0,87,0 | 0 | 0
+heridos,int64,0,0.0,142,0 | 0 | 0
+desaparece,int64,0,0.0,30,0 | 0 | 0
+afectados,int64,0,0.0,1008,818 | 16 | 5
+vivdest,int64,0,0.0,294,377 | 2 | 1
+vivafec,int64,0,0.0,237,0 | 2 | 0
+otros,str,22657,93.4,1358,Not mentioned | Not mentioned | Two tola gold and 11 muri rice was lost
+fuentes,str,16,0.07,13024,Disaster Review 1997 | Disaster Review 1997 | Disaster Review 1997
+valorloc,float64,0,0.0,1360,6099000.0 | 203000.0 | 125500.0
+valorus,int64,0,0.0,1,0 | 0 | 0
+fechapor,str,124,0.51,149,M.P.Koirala | suman | suman
+fechafec,str,118,0.49,1166,2004-4-7 | 2004-6-16 | 2004-6-16
+hay_muertos,int64,0,0.0,2,0 | 0 | 0
+hay_heridos,int64,0,0.0,2,0 | 0 | 0
+hay_deasparece,int64,0,0.0,2,0 | 0 | 0
+hay_afectados,int64,0,0.0,2,-1 | -1 | -1
+hay_vivdest,int64,0,0.0,2,-1 | -1 | -1
+hay_vivafec,int64,0,0.0,2,0 | -1 | 0
+hay_otros,int64,0,0.0,2,0 | 0 | 0
+socorro,int64,0,0.0,2,0 | 0 | 0
+salud,int64,0,0.0,2,0 | 0 | 0
+educacion,int64,0,0.0,2,0 | 0 | 0
+agropecuario,int64,0,0.0,2,0 | 0 | 0
+industrias,int64,0,0.0,2,0 | 0 | 0
+acueducto,int64,0,0.0,2,0 | 0 | 0
+alcantarillado,int64,0,0.0,2,0 | 0 | 0
+energia,int64,0,0.0,2,0 | 0 | 0
+comunicaciones,int64,0,0.0,2,0 | 0 | 0
+causa,str,755,3.11,11,OTHER | OTHER | OTHER
+descausa,str,9974,41.12,8021,Due to black fever | Diarrhoea | Incephalitis
+transporte,int64,0,0.0,2,0 | 0 | 0
+magnitud2,str,24036,99.09,60,1 inch | 100mm | 5.7
+nhospitales,int64,0,0.0,4,0 | 0 | 0
+nescuelas,int64,0,0.0,43,0 | 0 | 0
+nhectareas,float64,0,0.0,785,0.0 | 0.0 | 0.0
+cabezas,int64,0,0.0,213,0 | 0 | 0
+kmvias,int64,0,0.0,47,0 | 0 | 0
+duracion,int64,0,0.0,46,0 | 0 | 0
+damnificados,int64,0,0.0,49,0 | 0 | 0
+evacuados,int64,0,0.0,95,0 | 0 | 0
+hay_damnificados,int64,0,0.0,2,0 | 0 | 0
+hay_evacuados,int64,0,0.0,2,0 | 0 | 0
+hay_reubicados,int64,0,0.0,2,0 | 0 | 0
+reubicados,int64,0,0.0,236,0 | 0 | 0
+clave,int64,0,0.0,24257,4764 | 11934 | 11935
+glide,float64,24257,100.0,0,
+defaultab,float64,24257,100.0,0,
+approved,int64,0,0.0,1,0 | 0 | 0
+latitude,int64,0,0.0,1,0 | 0 | 0
+longitude,int64,0,0.0,1,0 | 0 | 0
+uu_id,str,0,0.0,24257,1213f1fe-444e-42dd-9d3f-e3244cb8b8d4 | d5185565-936b-4158-a14e-2be3c09ebcf6 | a411a199-570f-4f0b-95a0-dd4dd817a306
+di_comments,str,9963,41.07,12889,Rs 80000 Loss 100 maunds loss | Some huts were distroyed. | Mustard was lost
+clave_ext,int64,0,0.0,24257,4764 | 11934 | 11935

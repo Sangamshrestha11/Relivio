@@ -1,0 +1,12 @@
+column,data_type,missing_count,missing_percentage,non_missing_count
+level2,float64,4115,16.96,20142
+name2,str,4804,19.8,19453
+lugar,str,8507,35.07,15750
+otros,str,22657,93.4,1600
+fuentes,str,16,0.07,24241
+fechapor,str,124,0.51,24133
+fechafec,str,118,0.49,24139
+causa,str,755,3.11,23502
+descausa,str,9974,41.12,14283
+magnitud2,str,24036,99.09,221
+di_comments,str,9963,41.07,14294

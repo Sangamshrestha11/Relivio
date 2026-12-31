@@ -1,0 +1,153 @@
+orden,nombre_campo,descripcion_campo,label_campo,label_campo_en,pos_x,pos_y,lon_x,lon_y,color,tabnumber,fieldtype
+3,ADDITIONAL_LOSS_FROM_FIRE,"Losses other than buildings, property losses",Additional Loss from Fire(NRs),Additional Loss from Fire(NRs),0,0,8,0,0,,2
+5,COW_SHED,,Number of Cow Sheds,Number of Cow Sheds,0,0,4,0,0,,1
+4,GRAINS_IN_QUINTAL,Losses from Agriculture,Grains in Quintal,Grains in Quintal,0,0,4,0,0,,1
+1,MEN_DEAD,Dead of Male,Dead of Male,Dead of Male,0,0,4,0,0,,1
+2,WOMEN_DEAD,Dead of Female,Dead of Female,Dead of Female,0,0,4,0,0,,1
+201,DEATHS_FEMALE,Deaths female,Deaths female,Deaths female,0,0,7,0,0,,1
+202,DEATHS_MALE,Deaths male,Deaths male,Deaths male,0,0,7,0,0,,1
+203,DEATHS_CHILDREN,Deaths children,Deaths children,Deaths children,0,0,7,0,0,,1
+204,DEATHS_ADULTS,Deaths adults,Deaths adults,Deaths adults,0,0,7,0,0,,1
+205,DEATHS_ELDER,Deaths elder,Deaths elder,Deaths elder,0,0,7,0,0,,1
+206,DEATHS_DISABLED,Deaths disabled,Deaths disabled,Deaths disabled,0,0,7,0,0,,1
+207,DEATHS_POOR,Deaths poor,Deaths poor,Deaths poor,0,0,7,0,0,,1
+208,MISSING_FEMALE,Missing female,Missing female,Missing female,0,0,7,0,0,,1
+209,MISSING_MALE,Missing male,Missing male,Missing male,0,0,7,0,0,,1
+210,MISSING_CHILDREN,Missing children,Missing children,Missing children,0,0,7,0,0,,1
+211,MISSING_ADULTS,Missing adults,Missing adults,Missing adults,0,0,7,0,0,,1
+212,MISSING_ELDER,Missing elder,Missing elder,Missing elder,0,0,7,0,0,,1
+213,MISSING_DISABLED,Missing disabled,Missing disabled,Missing disabled,0,0,7,0,0,,1
+214,MISSING_POOR,Missing poor,Missing poor,Missing poor,0,0,7,0,0,,1
+215,INJURED_FEMALE,Injured female,Injured female,Injured female,0,0,7,0,0,,1
+216,INJURED_MALE,Injured male,Injured male,Injured male,0,0,7,0,0,,1
+217,INJURED_CHILDREN,Injured children,Injured children,Injured children,0,0,7,0,0,,1
+218,INJURED_ADULTS,Injured adults,Injured adults,Injured adults,0,0,7,0,0,,1
+219,INJURED_ELDER,Injured elder,Injured elder,Injured elder,0,0,7,0,0,,1
+220,INJURED_DISABLED,Injured disabled,Injured disabled,Injured disabled,0,0,7,0,0,,1
+221,INJURED_POOR,Injured poor,Injured poor,Injured poor,0,0,7,0,0,,1
+222,LIVING_DMGD_DWELLINGS,Living damaged dwellings,Living damaged dwellings,Living damaged dwellings,0,0,7,0,0,,1
+223,LIVING_DMGD_DWELLINGS_FEMALE,Living damaged dwellings female,Living damaged dwellings female,Living damaged dwellings female,0,0,7,0,0,,1
+224,LIVING_DMGD_DWELLINGS_MALE,Living damaged dwellings male,Living damaged dwellings male,Living damaged dwellings male,0,0,7,0,0,,1
+225,LIVING_DMGD_DWELLINGS_CHILDREN,Living damaged dwellings children,Living damaged dwellings children,Living damaged dwellings children,0,0,7,0,0,,1
+226,LIVING_DMGD_DWELLINGS_ADULTS,Living damaged dwellings adults,Living damaged dwellings adults,Living damaged dwellings adults,0,0,7,0,0,,1
+227,LIVING_DMGD_DWELLINGS_ELDER,Living damaged dwellings elder,Living damaged dwellings elder,Living damaged dwellings elder,0,0,7,0,0,,1
+228,LIVING_DMGD_DWELLINGS_DISABLED,Living damaged dwellings disabled,Living damaged dwellings disabled,Living damaged dwellings disabled,0,0,7,0,0,,1
+229,LIVING_DMGD_DWELLINGS_POOR,Living damaged dwellings poor,Living damaged dwellings poor,Living damaged dwellings poor,0,0,7,0,0,,1
+230,LIVING_DSTR_DWELLINGS,Living destroyed dwellings,Living destroyed dwellings,Living destroyed dwellings,0,0,7,0,0,,1
+231,LIVING_DSTR_DWELLINGS_FEMALE,Living destroyed dwellings female,Living destroyed dwellings female,Living destroyed dwellings female,0,0,7,0,0,,1
+232,LIVING_DSTR_DWELLINGS_MALE,Living destroyed dwellings male,Living destroyed dwellings male,Living destroyed dwellings male,0,0,7,0,0,,1
+233,LIVING_DSTR_DWELLINGS_CHILDREN,Living destroyed dwellings children,Living destroyed dwellings children,Living destroyed dwellings children,0,0,7,0,0,,1
+234,LIVING_DSTR_DWELLINGS_ADULTS,Living destroyed dwellings adults,Living destroyed dwellings adults,Living destroyed dwellings adults,0,0,7,0,0,,1
+235,LIVING_DSTR_DWELLINGS_ELDER,Living destroyed dwellings elder,Living destroyed dwellings elder,Living destroyed dwellings elder,0,0,7,0,0,,1
+236,LIVING_DSTR_DWELLINGS_DISABLED,Living destroyed dwellings disabled,Living destroyed dwellings disabled,Living destroyed dwellings disabled,0,0,7,0,0,,1
+237,LIVING_DSTR_DWELLINGS_POOR,Living destroyed dwellings poor,Living destroyed dwellings poor,Living destroyed dwellings poor,0,0,7,0,0,,1
+238,LIVELIHOOD_AFCTD,Livelihood affected,Livelihood affected,Livelihood affected,0,0,7,0,0,,1
+239,LIVELIHOODS_FEMALE,Livelihoods female,Livelihoods female,Livelihoods female,0,0,7,0,0,,1
+240,LIVELIHOODS_MALE,Livelihoods male,Livelihoods male,Livelihoods male,0,0,7,0,0,,1
+241,LIVELIHOODS_CHILDREN,Livelihoods children,Livelihoods children,Livelihoods children,0,0,7,0,0,,1
+242,LIVELIHOODS_ADULTS,Livelihoods adults,Livelihoods adults,Livelihoods adults,0,0,7,0,0,,1
+243,LIVELIHOODS_ELDER,Livelihoods elder,Livelihoods elder,Livelihoods elder,0,0,7,0,0,,1
+244,LIVELIHOODS_DISABLED,Livelihoods disabled,Livelihoods disabled,Livelihoods disabled,0,0,7,0,0,,1
+245,LIVELIHOODS_POOR,Livelihoods poor,Livelihoods poor,Livelihoods poor,0,0,7,0,0,,1
+247,HA_DMGD,Ha damaged,Ha damaged,Ha damaged,0,0,15,0,0,,2
+248,HA_DSTR,Ha destroyed,Ha destroyed,Ha destroyed,0,0,15,0,0,,2
+249,LOSS_CROPS,Loss from crops,Loss from crops,Loss from crops,0,0,15,0,0,,2
+252,LIVESTOCK_TOTAL,Livestock total,Livestock total,Livestock total,0,0,7,0,0,,1
+253,LIVESTOCK_DMGD,Livestock damaged,Livestock damaged,Livestock damaged,0,0,7,0,0,,1
+254,LOSS_LIVESTOCK_TOTAL,Loss from livestock total,Loss from livestock total,Loss from livestock total,0,0,15,0,0,,2
+257,HA_FOREST_TOTAL,Ha forest total,Ha forest total,Ha forest total,0,0,15,0,0,,2
+258,HA_FOREST_DMGD,Ha forest damaged,Ha forest damaged,Ha forest damaged,0,0,15,0,0,,2
+259,HA_FOREST_DSTR,Ha forest destroyed,Ha forest destroyed,Ha forest destroyed,0,0,15,0,0,,2
+260,LOSS_FOREST_TOTAL,Loss from forest total,Loss from forest total,Loss from forest total,0,0,15,0,0,,2
+263,HA_AQUACULTURE_TOTAL,Ha aquaculture total,Ha aquaculture total,Ha aquaculture total,0,0,15,0,0,,2
+264,HA_AQUACULTURE_DMGD,Ha aquaculture damaged,Ha aquaculture damaged,Ha aquaculture damaged,0,0,15,0,0,,2
+265,HA_AQUACULTURE_DSTR,Ha aquaculture destroyed,Ha aquaculture destroyed,Ha aquaculture destroyed,0,0,15,0,0,,2
+266,LOSS_AQUACULTURE_TOTAL,Loss from aquaculture total,Loss from aquaculture total,Loss from aquaculture total,0,0,15,0,0,,2
+269,VESSELS_TOTAL,Vessels total,Vessels total,Vessels total,0,0,7,0,0,,1
+270,VESSELS_DMGD,Vessels damaged,Vessels damaged,Vessels damaged,0,0,7,0,0,,1
+271,VESSELS_DSTR,Vessels destroyed,Vessels destroyed,Vessels destroyed,0,0,7,0,0,,1
+272,LOSS_VESSELS_TOTAL,Loss from vessels total,Loss from vessels total,Loss from vessels total,0,0,15,0,0,,2
+275,STOCK_FACILITIES_AFCTD,Stock facilities affected,Stock facilities affected,Stock facilities affected,0,0,7,0,0,,1
+276,STOCK_FACILITIES_DMGD,Stock facilities damaged,Stock facilities damaged,Stock facilities damaged,0,0,7,0,0,,1
+277,STOCK_FACILITIES_DSTR,Stock facilities destroyed,Stock facilities destroyed,Stock facilities destroyed,0,0,7,0,0,,1
+278,STOCK_LOSS_AFCTD,Stock loss affected,Stock loss affected,Stock loss affected,0,0,15,0,0,,2
+281,AGRI_ASSETS_AFCTD,Agricultural assets affected,Agricultural assets affected,Agricultural assets affected,0,0,7,0,0,,1
+282,AGRI_ASSETS_DMGD,Agricultural assets damaged,Agricultural assets damaged,Agricultural assets damaged,0,0,7,0,0,,1
+283,AGRI_ASSETS_DSTR,Agricultural assets destroyed,Agricultural assets destroyed,Agricultural assets destroyed,0,0,7,0,0,,1
+284,AGRI_ASSETS_LOSS_AFCTD,Agricultural assets loss affected,Agricultural assets loss affected,Agricultural assets loss affected,0,0,15,0,0,,2
+287,PRODUCTIVE_ASSETS_AFCTD,Productive assets affected,Productive assets affected,Productive assets affected,0,0,7,0,0,,1
+288,PRODUCTIVE_ASSETS_DMGD,Productive assets damaged,Productive assets damaged,Productive assets damaged,0,0,7,0,0,,1
+289,PRODUCTIVE_ASSETS_DSTR,Productive assets destroyed,Productive assets destroyed,Productive assets destroyed,0,0,7,0,0,,1
+290,PRODUCTIVE_ASSETS_LOSS_AFCTD,Productive assets loss affected,Productive assets loss affected,Productive assets loss affected,0,0,15,0,0,,2
+293,HOUSES_TOTAL,Houses total,Houses total,Houses total,0,0,7,0,0,,1
+294,LOSS_DWELLINGS,Loss from dwellings,Loss from dwellings,Loss from dwellings,0,0,15,0,0,,2
+295,LOSS_DWELLINGS_DMGD,Loss from dwellings damaged,Loss from dwellings damaged,Loss from dwellings damaged,0,0,15,0,0,,2
+296,LOSS__DWELLINGSDSTR,Loss from  dwellingsdestroyed,Loss from  dwellingsdestroyed,Loss from  dwellingsdestroyed,0,0,15,0,0,,2
+297,HEALTH_FACILITIES_DMGD,Health facilities damaged,Health facilities damaged,Health facilities damaged,0,0,7,0,0,,1
+298,HEALTH_FACILITIES_DSTR,Health facilities destroyed,Health facilities destroyed,Health facilities destroyed,0,0,7,0,0,,1
+299,LOSS_HEALTH_FACILITIES,Loss from health facilities,Loss from health facilities,Loss from health facilities,0,0,12,0,0,,2
+302,EDUCATION_DMGD,Education damaged,Education damaged,Education damaged,0,0,7,0,0,,1
+303,EDUCATION_DSTR,Education destroyed,Education destroyed,Education destroyed,0,0,7,0,0,,1
+304,LOSS_EDUCATION,Loss from education,Loss from education,Loss from education,0,0,15,0,0,,2
+307,NUMBER_INFRASTRUCTURES,Number infrastructures,Number infrastructures,Number infrastructures,0,0,7,0,0,,1
+308,NUMBER_DMGD_INFRASTRUCTURES,Number damaged infrastructures,Number damaged infrastructures,Number damaged infrastructures,0,0,7,0,0,,1
+309,NUMBER_DSTR_INFRASTRUCTURES,Number destroyed infrastructures,Number destroyed infrastructures,Number destroyed infrastructures,0,0,7,0,0,,1
+310,LOSS_INFRASTRUCTURES,Loss from infrastructures,Loss from infrastructures,Loss from infrastructures,0,0,15,0,0,,2
+313,LOSS_CULTURAL_FIXED,Loss from cultural fixed,Loss from cultural fixed,Loss from cultural fixed,0,0,15,0,0,,2
+314,LOSS_CULTURAL_MOBILE_DMGD,Loss from cultural mobile damaged,Loss from cultural mobile damaged,Loss from cultural mobile damaged,0,0,15,0,0,,2
+315,LOSS_CULTURAL_MOBILE_DSTR,Loss from cultural mobile destroyed,Loss from cultural mobile destroyed,Loss from cultural mobile destroyed,0,0,15,0,0,,2
+316,CULTURAL_FIXED_DMGD,Cultural fixed damaged,Cultural fixed damaged,Cultural fixed damaged,0,0,7,0,0,,1
+317,CULTURAL_FIXED_DSTR,Cultural fixed destroyed,Cultural fixed destroyed,Cultural fixed destroyed,0,0,7,0,0,,1
+318,CULTURAL_MOBILE_DMGD,Cultural mobile damaged,Cultural mobile damaged,Cultural mobile damaged,0,0,7,0,0,,1
+319,CULTURAL_MOBILE_DSTR,Cultural mobile destroyed,Cultural mobile destroyed,Cultural mobile destroyed,0,0,7,0,0,,1
+320,LOSS_48,"Loss: Rice, paddy",,"Loss: Rice, paddy",0,0,12,0,0,,2
+320,TOTAL_48,"Total: Rice, paddy",,"Total: Rice, paddy",0,0,12,0,0,,2
+320,DAMAGED_48,"Damaged: Rice, paddy",,"Damaged: Rice, paddy",0,0,12,0,0,,2
+320,DESTRYD_48,"Destroyed: Rice, paddy",,"Destroyed: Rice, paddy",0,0,12,0,0,,2
+321,LOSS_5,Loss: Maize,,Loss: Maize,0,0,12,0,0,,2
+321,TOTAL_5,Total: Maize,,Total: Maize,0,0,12,0,0,,2
+321,DAMAGED_5,Damaged: Maize,,Damaged: Maize,0,0,12,0,0,,2
+321,DESTRYD_5,Destroyed: Maize,,Destroyed: Maize,0,0,12,0,0,,2
+322,LOSS_3,Loss: Wheat,,Loss: Wheat,0,0,12,0,0,,2
+322,TOTAL_3,Total: Wheat,,Total: Wheat,0,0,12,0,0,,2
+322,DAMAGED_3,Damaged: Wheat,,Damaged: Wheat,0,0,12,0,0,,2
+322,DESTRYD_3,Destroyed: Wheat,,Destroyed: Wheat,0,0,12,0,0,,2
+323,LOSS_8,Loss: Millet,,Loss: Millet,0,0,12,0,0,,2
+323,TOTAL_8,Total: Millet,,Total: Millet,0,0,12,0,0,,2
+323,DAMAGED_8,Damaged: Millet,,Damaged: Millet,0,0,12,0,0,,2
+323,DESTRYD_8,Destroyed: Millet,,Destroyed: Millet,0,0,12,0,0,,2
+324,LOSS_81,Loss: Sugar cane,,Loss: Sugar cane,0,0,12,0,0,,2
+324,TOTAL_81,Total: Sugar cane,,Total: Sugar cane,0,0,12,0,0,,2
+324,DAMAGED_81,Damaged: Sugar cane,,Damaged: Sugar cane,0,0,12,0,0,,2
+324,DESTRYD_81,Destroyed: Sugar cane,,Destroyed: Sugar cane,0,0,12,0,0,,2
+325,LOSS_49,Loss: Potatoes,,Loss: Potatoes,0,0,12,0,0,,2
+325,TOTAL_49,Total: Potatoes,,Total: Potatoes,0,0,12,0,0,,2
+325,DAMAGED_49,Damaged: Potatoes,,Damaged: Potatoes,0,0,12,0,0,,2
+325,DESTRYD_49,Destroyed: Potatoes,,Destroyed: Potatoes,0,0,12,0,0,,2
+326,LOSS_185,Loss: Goats,,Loss: Goats,0,0,12,0,0,,2
+326,TOTAL_185,Total: Goats,,Total: Goats,0,0,12,0,0,,2
+326,DAMAGED_185,Damaged: Goats,,Damaged: Goats,0,0,12,0,0,,2
+326,DESTRYD_185,Destroyed: Goats,,Destroyed: Goats,0,0,12,0,0,,2
+327,LOSS_176,Loss: Cattle,,Loss: Cattle,0,0,12,0,0,,2
+327,TOTAL_176,Total: Cattle,,Total: Cattle,0,0,12,0,0,,2
+327,DAMAGED_176,Damaged: Cattle,,Damaged: Cattle,0,0,12,0,0,,2
+327,DESTRYD_176,Destroyed: Cattle,,Destroyed: Cattle,0,0,12,0,0,,2
+328,LOSS_177,Loss: Buffaloes,,Loss: Buffaloes,0,0,12,0,0,,2
+328,TOTAL_177,Total: Buffaloes,,Total: Buffaloes,0,0,12,0,0,,2
+328,DAMAGED_177,Damaged: Buffaloes,,Damaged: Buffaloes,0,0,12,0,0,,2
+328,DESTRYD_177,Destroyed: Buffaloes,,Destroyed: Buffaloes,0,0,12,0,0,,2
+329,LOSS_187,Loss: Pigs,,Loss: Pigs,0,0,12,0,0,,2
+329,TOTAL_187,Total: Pigs,,Total: Pigs,0,0,12,0,0,,2
+329,DAMAGED_187,Damaged: Pigs,,Damaged: Pigs,0,0,12,0,0,,2
+329,DESTRYD_187,Destroyed: Pigs,,Destroyed: Pigs,0,0,12,0,0,,2
+330,LOSS_184,Loss: Sheep,,Loss: Sheep,0,0,12,0,0,,2
+330,TOTAL_184,Total: Sheep,,Total: Sheep,0,0,12,0,0,,2
+330,DAMAGED_184,Damaged: Sheep,,Damaged: Sheep,0,0,12,0,0,,2
+330,DESTRYD_184,Destroyed: Sheep,,Destroyed: Sheep,0,0,12,0,0,,2
+331,LOSS_357,Loss: Roads,Loss: Roads,Loss: Roads,0,0,12,0,0,,2
+331,TOTAL_357,Total: Roads,Total: Roads,Total: Roads,0,0,12,0,0,,2
+331,DAMAGED_357,Damaged: Roads,Damaged: Roads,Damaged: Roads,0,0,12,0,0,,2
+331,DESTRYD_357,Destroyed: Roads,Destroyed: Roads,Destroyed: Roads,0,0,12,0,0,,2
+320,PUBLIC_ADMIN_SERVICE,Disruptions to Public Administration Service,Disruptions to Public Administration Service,Disruptions to Public Administration Service,0,0,7,0,0,,1
+321,SOLID_WASTE_SERVICE,Disruptions to Solid Waste Service,Disruptions to Solid Waste Service,Disruptions to Solid Waste Service,0,0,7,0,0,,1
+6,RELIEFTYPE,,Type of Relief provided,Type of Relief provided,0,0,30,0,0,0,0
