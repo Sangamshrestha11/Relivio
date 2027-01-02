@@ -1,7 +1,7 @@
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { roles } from '../../../shared/config/roles'
-import { sampleData } from '../../../shared/data/sampleData'
+import { useData } from '../../../shared/data/dataContext'
 import { getNotifications } from '../../../shared/data/selectors'
 import { dateFromToday, formatDate } from '../../../shared/utils/format'
 import { useAuth } from '../../auth/authContext'
@@ -13,10 +13,11 @@ import { getStats, getSummary, quickActions } from '../dashboardData'
 
 export default function Dashboard() {
   const { user } = useAuth()
+  const { data } = useData()
   const { role } = user
-  const summary = getSummary(sampleData, user)
-  const stats = getStats(sampleData, user, summary)
-  const notifications = getNotifications(sampleData, user)
+  const summary = getSummary(data, user)
+  const stats = getStats(data, user, summary)
+  const notifications = getNotifications(data, user)
   const [actionPath, actionLabel] = quickActions[role]
 
   return (
@@ -60,12 +61,12 @@ export default function Dashboard() {
       {['admin', 'operations'].includes(role) && (
         <OperationsPanels
           role={role}
-          data={sampleData}
+          data={data}
           summary={summary}
           notifications={notifications}
         />
       )}
-      {role === 'warehouse' && <WarehousePanels data={sampleData} notifications={notifications} />}
+      {role === 'warehouse' && <WarehousePanels data={data} notifications={notifications} />}
       {['field', 'user'].includes(role) && (
         <FieldPanels role={role} summary={summary} notifications={notifications} />
       )}

@@ -4,11 +4,11 @@ import { dateFromToday as date } from '../utils/format'
 // Later, each list will come from a FastAPI endpoint instead.
 export const sampleData = {
   disasters: [
-    { id: 'DS-101', title: 'Koshi River Flooding', category: 'Flood', district: 'Sunsari', severity: 'Critical', status: 'Active', date: date(-1) },
-    { id: 'DS-102', title: 'Melamchi Slope Failure', category: 'Landslide', district: 'Sindhupalchok', severity: 'High', status: 'Active', date: date(-3) },
-    { id: 'DS-103', title: 'Biratnagar Urban Flooding', category: 'Flood', district: 'Morang', severity: 'High', status: 'Active', date: date(-5) },
-    { id: 'DS-104', title: 'Mechi River Overflow', category: 'Flood', district: 'Jhapa', severity: 'Moderate', status: 'Monitoring', date: date(-9) },
-    { id: 'DS-105', title: 'Balaju Industrial Fire', category: 'Fire', district: 'Kathmandu', severity: 'Moderate', status: 'Resolved', date: date(-13) },
+    { id: 'DS-101', title: 'Koshi River Flooding', category: 'Flood', district: 'Sunsari', location: 'Barahakshetra', severity: 'Critical', status: 'Active', date: date(-1), description: 'Floodwater has cut access to several riverbank settlements.' },
+    { id: 'DS-102', title: 'Melamchi Slope Failure', category: 'Landslide', district: 'Sindhupalchok', location: 'Melamchi', severity: 'High', status: 'Active', date: date(-3), description: 'Slope failure has displaced households in wards 6 and 7.' },
+    { id: 'DS-103', title: 'Biratnagar Urban Flooding', category: 'Flood', district: 'Morang', location: 'Biratnagar', severity: 'High', status: 'Active', date: date(-5), description: 'Low-lying neighbourhoods require temporary shelter and drinking water.' },
+    { id: 'DS-104', title: 'Mechi River Overflow', category: 'Flood', district: 'Jhapa', location: 'Bhadrapur', severity: 'Moderate', status: 'Monitoring', date: date(-9), description: 'Local teams are monitoring river levels and road access.' },
+    { id: 'DS-105', title: 'Balaju Industrial Fire', category: 'Fire', district: 'Kathmandu', location: 'Kathmandu', severity: 'Moderate', status: 'Resolved', date: date(-13), description: 'Local responders have contained the fire.' },
   ],
 
   areas: [

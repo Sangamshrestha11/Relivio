@@ -5,6 +5,7 @@ import Login from '../modules/auth/pages/Login'
 import Register from '../modules/auth/pages/Register'
 import ResetPassword from '../modules/auth/pages/ResetPassword'
 import Dashboard from '../modules/dashboard/pages/Dashboard'
+import Disasters from '../modules/disasters/pages/Disasters'
 import ComingSoon from './ComingSoon'
 import { GuestOnly, RequireAuth, RequireRole } from './guards'
 import { navigation } from './navigation'
@@ -13,6 +14,7 @@ import WorkspaceLayout from './WorkspaceLayout'
 // When a module is ready, add its page here. Everything else shows ComingSoon.
 const pages = {
   dashboard: <Dashboard />,
+  disasters: <Disasters />,
 }
 
 export const router = createBrowserRouter([

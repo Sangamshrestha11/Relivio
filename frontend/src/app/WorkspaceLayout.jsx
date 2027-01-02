@@ -8,7 +8,7 @@ import Modal from '../shared/components/Modal'
 import NotificationList from '../shared/components/NotificationList'
 import ThemeButton from '../shared/components/ThemeButton'
 import { roles } from '../shared/config/roles'
-import { sampleData } from '../shared/data/sampleData'
+import { useData } from '../shared/data/dataContext'
 import { getNotifications } from '../shared/data/selectors'
 import { iconButton, input, panel } from '../shared/styles/classes'
 import { navigation } from './navigation'
@@ -95,13 +95,14 @@ function AccountMenu({ user, onLogout }) {
 
 export default function WorkspaceLayout() {
   const { user, logout } = useAuth()
+  const { data } = useData()
   const { pathname } = useLocation()
   const [overlay, setOverlay] = useState('') // '', 'menu', 'search' or 'notifications'
   const [search, setSearch] = useState('')
 
   const links = navigation.filter((item) => item.roles.includes(user.role))
   const current = links.find((item) => item.slug === pathname.split('/')[1]) ?? links[0]
-  const notifications = getNotifications(sampleData, user)
+  const notifications = getNotifications(data, user)
   const results = links.filter((item) =>
     item.label.toLowerCase().includes(search.trim().toLowerCase()),
   )

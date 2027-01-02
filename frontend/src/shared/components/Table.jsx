@@ -1,4 +1,4 @@
-// columns: [{ key, label, render? }]
+// columns: [{ key, label, render? }]  render receives (value, row)
 export default function Table({ columns, rows, empty = 'No records match this view.' }) {
   return (
     <div className="overflow-x-auto">
@@ -17,7 +17,7 @@ export default function Table({ columns, rows, empty = 'No records match this vi
             <tr key={row.id} className="border-t border-line hover:bg-canvas">
               {columns.map(({ key, render }) => (
                 <td key={key} className="px-4 py-2.5">
-                  {render ? render(row[key]) : (row[key] ?? '—')}
+                  {render ? render(row[key], row) : (row[key] ?? '—')}
                 </td>
               ))}
             </tr>
